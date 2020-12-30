@@ -1,0 +1,1 @@
+A collection of ideas based on literatures
